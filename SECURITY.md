@@ -22,7 +22,7 @@ A helpful report includes:
 
 -   We will acknowledge your report within **5 business days**.
 -   We will keep you updated as we investigate and work on a fix.
--   Once a fix is released, we will publish a [GitHub Security Advisory](https://github.com/semaphore-protocol/semaphore/security/advisories) and credit you, unless you prefer to remain anonymous.
+-   Once the issue is resolved (or, for unmaintained versions, confirmed), we will publish a [GitHub Security Advisory](https://github.com/semaphore-protocol/semaphore/security/advisories) and credit you, unless you prefer to remain anonymous.
 
 Please give us a reasonable amount of time to fix the issue before disclosing it publicly.
 
@@ -44,6 +44,7 @@ This policy covers the code in this repository, including:
 -   Smart contracts (`packages/contracts`)
 -   JavaScript libraries (`packages/core`, `packages/identity`, `packages/group`, `packages/proof`, `packages/data`, `packages/utils`, `packages/hardhat`)
 -   CLI and templates (`packages/cli`, `packages/cli-template-*`)
+-   Subgraph (`apps/subgraph`)
 
 Third-party dependencies (e.g. snarkjs, circomlib, zk-kit) are out of scope. Please report issues in them to their maintainers. If such an issue affects Semaphore, you are welcome to report it here as well.
 
