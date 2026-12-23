@@ -1,5 +1,5 @@
-import * as constants from "./constants"
-import decodeMessage from "./decode-message"
+import * as constants from "./constants.js"
+import decodeMessage from "./decode-message.js"
 
-export * from "./networks"
+export * from "./networks/index.js"
 export { constants, decodeMessage }

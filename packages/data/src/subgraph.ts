@@ -1,10 +1,10 @@
 import { defaultNetwork, SupportedNetwork } from "@semaphore-protocol/utils/networks"
 import { AxiosRequestConfig } from "axios"
 import { requireString, requireObject, requireBoolean } from "@zk-kit/utils/error-handlers"
-import getURL from "./getURL"
-import request from "./request"
-import { GroupOptions, GroupResponse } from "./types"
-import { jsDateToGraphqlDate } from "./utils"
+import getURL from "./getURL.js"
+import request from "./request.js"
+import { GroupOptions, GroupResponse } from "./types/index.js"
+import { jsDateToGraphqlDate } from "./utils.js"
 
 /**
  * The SemaphoreSubgraph class provides an interface to interact with the Semaphore smart contract

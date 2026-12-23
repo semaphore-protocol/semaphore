@@ -1,6 +1,6 @@
-import SemaphoreEthers from "./ethers"
-import SemaphoreSubgraph from "./subgraph"
-import SemaphoreViem from "./viem"
+import SemaphoreEthers from "./ethers.js"
+import SemaphoreSubgraph from "./subgraph.js"
+import SemaphoreViem from "./viem.js"
 
-export * from "./types"
+export * from "./types/index.js"
 export { SemaphoreSubgraph, SemaphoreEthers, SemaphoreViem }

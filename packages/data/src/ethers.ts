@@ -18,8 +18,8 @@ import {
 } from "ethers/providers"
 import { SemaphoreABI } from "@semaphore-protocol/utils/constants"
 import { requireString } from "@zk-kit/utils/error-handlers"
-import { EthersNetwork, EthersOptions, GroupResponse } from "./types"
-import getEvents from "./getEvents"
+import { EthersNetwork, EthersOptions, GroupResponse } from "./types/index.js"
+import getEvents from "./getEvents.js"
 
 /**
  * The SemaphoreEthers class provides a high-level interface to interact with the Semaphore smart contract

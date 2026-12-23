@@ -5,10 +5,17 @@
  * by Semaphore.
  */
 
-import deployedContracts from "./deployed-contracts.json"
-import supportedNetworks from "./supported-networks"
+import _deployedContracts from "./deployed-contracts.json"
+import supportedNetworks from "./supported-networks.js"
 
 export type SupportedNetwork = keyof typeof supportedNetworks
+
+// Semaphore contracts deployed on each supported network.
+// The type is explicit because the JSON file is not published with the type declarations.
+export const deployedContracts: {
+    network: string
+    contracts: { name: string; address: string; startBlock: number }[]
+}[] = _deployedContracts
 
 // Default Semaphore network.
 export const defaultNetwork: SupportedNetwork = "sepolia"
@@ -63,4 +70,4 @@ export function getDeployedContract(supportedNetwork: SupportedNetwork) {
     }
 }
 
-export { deployedContracts, supportedNetworks }
+export { supportedNetworks }

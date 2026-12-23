@@ -18,7 +18,7 @@ import {
     Chain,
     Log
 } from "viem"
-import { GroupResponse, ViemNetwork, ViemOptions } from "./types"
+import { GroupResponse, ViemNetwork, ViemOptions } from "./types/index.js"
 
 // Define types for the event logs to properly access args
 type GroupCreatedLog = Log<bigint, number, boolean, any, any, any, "GroupCreated"> & {
