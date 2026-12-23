@@ -6,9 +6,9 @@ import { requireDefined, requireNumber, requireObject, requireTypes } from "@zk-
 import { packGroth16Proof } from "@zk-kit/utils/proof-packing"
 import type { BigNumberish } from "ethers"
 import { groth16, type NumericString } from "snarkjs"
-import hash from "./hash"
-import toBigInt from "./to-bigint"
-import type { SemaphoreProof } from "./types"
+import hash from "./hash.js"
+import toBigInt from "./to-bigint.js"
+import type { SemaphoreProof } from "./types/index.js"
 
 /**
  * It generates a Semaphore proof, i.e. a zero-knowledge proof that an identity that

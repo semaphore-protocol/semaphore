@@ -14,7 +14,8 @@ const projects: any = fs
         setupFiles: ["dotenv/config"],
         moduleNameMapper: {
             "@semaphore-protocol/(.*)/(.*)": "<rootDir>/../$1/src/$2",
-            "@semaphore-protocol/(.*)": "<rootDir>/../$1/src"
+            "@semaphore-protocol/(.*)": "<rootDir>/../$1/src",
+            "^(\\.{1,2}/.*)\\.js$": "$1"
         }
     }))
 

@@ -18,12 +18,12 @@
             "default": "./src/identity/index.js"
         },
         "./group": {
-            "types": "./src/identity/types/index.d.ts",
+            "types": "./src/group/types/index.d.ts",
             "require": "./src/group/index.cjs",
             "default": "./src/group/index.js"
         },
         "./proof": {
-            "types": "./src/identity/types/index.d.ts",
+            "types": "./src/proof/types/index.d.ts",
             "require": "./src/proof/index.cjs",
             "default": "./src/proof/index.js"
         }

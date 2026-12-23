@@ -2,8 +2,8 @@ import { MAX_DEPTH, MIN_DEPTH } from "@semaphore-protocol/utils/constants"
 import { requireArray, requireDefined, requireNumber, requireObject, requireString } from "@zk-kit/utils/error-handlers"
 import { unpackGroth16Proof } from "@zk-kit/utils/proof-packing"
 import { groth16 } from "snarkjs"
-import hash from "./hash"
-import { SemaphoreProof } from "./types"
+import hash from "./hash.js"
+import { SemaphoreProof } from "./types/index.js"
 import verificationKeys from "./verification-keys.json"
 
 /**
